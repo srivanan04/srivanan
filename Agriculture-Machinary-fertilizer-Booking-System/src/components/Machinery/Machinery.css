@@ -1,0 +1,379 @@
+/* Main Machinery Page Styles */
+.machinery-page {
+  min-height: 100vh;
+  background: #f8f9fa;
+  padding: 20px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header Section */
+.machinery-header {
+  background: linear-gradient(135deg, #2c5f2d 0%, #4caf50 100%);
+  color: white;
+  padding: 40px 0;
+  text-align: center;
+  margin-bottom: 30px;
+  border-radius: 12px;
+}
+
+.machinery-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.machinery-header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/* Search Section */
+.search-section {
+  margin-bottom: 30px;
+}
+
+.search-box {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.search-input {
+  width: 100%;
+  padding: 14px 50px 14px 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: white;
+  transition: all 0.3s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+}
+
+.search-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  color: #666;
+}
+
+/* Category Section */
+.category-section {
+  margin-bottom: 30px;
+}
+
+.category-section h3 {
+  font-size: 1.3rem;
+  color: #2c5f2d;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.category-filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.category-btn {
+  padding: 10px 20px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  color: #666;
+}
+
+.category-btn:hover {
+  border-color: #4caf50;
+  color: #4caf50;
+}
+
+.category-btn.active {
+  background: #4caf50;
+  border-color: #4caf50;
+  color: white;
+}
+
+/* Machinery Grid Section - UPDATED ALIGNMENT */
+.machinery-grid-section {
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  color: #2c5f2d;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.machinery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.machinery-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.machinery-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.card-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+}
+
+.availability-badge {
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.availability-badge.available {
+  background: #e8f5e8;
+  color: #2c5f2d;
+}
+
+.availability-badge.unavailable {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.card-image {
+  background: linear-gradient(135deg, #f5f5f5, #e0e0e0);
+  padding: 30px 20px;
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+  flex-shrink: 0;
+}
+
+.machine-icon {
+  font-size: 3rem;
+  color: #4caf50;
+}
+
+.card-content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.machine-category {
+  color: #4caf50;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.machine-name {
+  font-size: 1.3rem;
+  color: #2c5f2d;
+  margin-bottom: 10px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.machine-description {
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+  flex: 1;
+}
+
+/* Specifications Section - ALIGNED LIKE FERTILIZER CARDS */
+.machine-specs {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.spec-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.spec-row:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.spec-label {
+  font-weight: 600;
+  color: #555;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+.spec-value {
+  color: #2c5f2d;
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+/* Card Footer - ALIGNED LIKE FERTILIZER PRICING */
+.card-footer {
+  padding: 0 20px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.price-info {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2c5f2d;
+}
+
+.price-unit {
+  color: #666;
+  font-size: 0.8rem;
+}
+
+.book-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 120px;
+}
+
+.book-button.available {
+  background: #4caf50;
+  color: white;
+}
+
+.book-button.available:hover {
+  background: #45a049;
+}
+
+.book-button.disabled {
+  background: #9e9e9e;
+  color: white;
+  cursor: not-allowed;
+}
+
+/* No Results */
+.no-results {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.no-results-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  opacity: 0.5;
+  color: #4caf50;
+}
+
+.no-results h3 {
+  color: #2c5f2d;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.no-results p {
+  color: #666;
+  font-size: 1rem;
+  max-width: 400px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+  
+  .machinery-header {
+    padding: 30px 0;
+  }
+  
+  .machinery-header h1 {
+    font-size: 2rem;
+  }
+  
+  .machinery-header p {
+    font-size: 1rem;
+  }
+  
+  .machinery-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .card-content {
+    padding: 15px;
+  }
+  
+  .card-footer {
+    padding: 0 15px 15px;
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+  }
+  
+  .book-button {
+    width: 100%;
+  }
+  
+  .price-info {
+    justify-content: center;
+  }
+}
